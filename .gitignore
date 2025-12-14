@@ -1,0 +1,16 @@
+# Python
+myenv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Node / Frontend
+frontend/node_modules/
+node_modules/
+frontend/node_modules/.cache/
+
+# Build artifacts
+dist/
+build/
